@@ -28,7 +28,7 @@ Because this app relies entirely on your local filesystem to store data (no data
    ```
    git clone https://github.com/deaddogdown/gh-categories.git
    ```
-3. visit the url in your browser "http://localhost/gh-categories/index.php"
+3. visit the url in your browser "http://localhost/gh-categories/"
 4. Enter your github username in the name field and tap save.
 5. Tap "Fetch Repos" and wait while the script runs.
 6. Switch to "Repo List" and create your own tags.
