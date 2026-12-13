@@ -4,7 +4,7 @@ A simple, unbloated, single-file PHP app to organize your GitHub repositories on
 
 If you have hundreds of repos, GitHub's native project management can feel like a spreadsheet with no columns. **gh-categories** solves this by giving you a fast, dark-mode, single-page interface to tag, sort, and filter your repositories into custom categories. 
 
-No databases. No build steps. No `node_modules`. Just drop it on a PHP server and go.
+No databases. No build steps. No `node_modules`. Just drop it on your PHP server and go.
 
 <img width="1366" height="580" alt="ScreenRecord_20261213-084054" src="https://github.com/user-attachments/assets/a25eb077-f805-4d1f-af58-45d2ade97797" />
 
