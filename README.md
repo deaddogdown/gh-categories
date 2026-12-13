@@ -38,4 +38,4 @@ Because this app relies entirely on your local filesystem to store data (no data
 
 Every repo entry has a settings link and a "visit repo" link. You can visit the settings page for any of your repo's on github by clicking the small gear icon, and if you wish to visit your repo on github, click the "visit repo" button.
 
-Categorizing and ordering your repos now lets you look at github with a fresh set of eyes.
+Categorizing and ordering your repos now lets you look at github with a fresh set of eyes. Booyakasha👊
