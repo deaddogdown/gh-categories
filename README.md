@@ -6,8 +6,7 @@ If you have hundreds of repos, GitHub's native project management can feel like 
 
 No databases. No build steps. No `node_modules`. Just drop it on a PHP server and go.
 
-![gh-categories screenshot](https://via.placeholder.com/1000x500?text=Add+your+screenshot+here) 
-*(Tip: Take a nice screenshot of your repo list and drop it here)*
+<img width="1366" height="580" alt="ScreenRecord_20261213-084054" src="https://github.com/user-attachments/assets/a25eb077-f805-4d1f-af58-45d2ade97797" />
 
 ## Features
 
