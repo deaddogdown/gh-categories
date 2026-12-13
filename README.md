@@ -1,6 +1,6 @@
 # gh-categories
 
-A simple, unbloated, single-file PHP app to organize your GitHub repositories on a local server.
+A simple, unbloated, single-file PHP app to organize your GitHub repositories on your own local server.
 
 If you have hundreds of repos, GitHub's native project management can feel like a spreadsheet with no columns. **gh-categories** solves this by giving you a fast, dark-mode, single-page interface to tag, sort, and filter your repositories into custom categories. 
 
